@@ -1,0 +1,29 @@
+h1{
+  color:brown;
+  text-align: center;
+}
+input[type="text"],
+input[type="email"]{
+  margin-right: 50%;
+  padding: 5px;
+  margin-top: 2%;
+}
+
+*{
+  margin-left: 10px;
+  background-color: aqua;
+
+}
+
+div{
+  margin-top:10px;
+  background-color: brown;
+  margin-right:50%;
+  
+}
+button:hover{
+  color: rgb(4, 109, 74);
+  font-size: larger;
+  background-color: blueviolet;
+
+}
